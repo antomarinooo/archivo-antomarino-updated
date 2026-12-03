@@ -579,10 +579,6 @@ stage1: {
         ],
       },
     ],
-    embedVideo: {
-      youtubeId: 'ReOIJFFT9kw',
-      title: 'Video · Examen Taller Gráfico II',
-    },
     pdfs: [
       {
         src: 'assets/proyectos/examen-tg2/investigacion-examen-tg2.pdf',
