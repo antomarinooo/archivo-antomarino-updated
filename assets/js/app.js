@@ -547,30 +547,178 @@ stage1: {
     icon: '⚡',
     year: '2026',
     parte: 'Examen',
-    tags: ['Examen', 'Taller Gráfico II', 'La Torre', 'Tarot'],
-    cover: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-3.jpg',
-    gallery: [
-      { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-1.png', caption: 'Investigación Examen Taller Gráfico II — lámina 1' },
-      { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-2.png', caption: 'Investigación Examen Taller Gráfico II — lámina 2' },
-      { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-3.jpg', caption: 'Investigación Examen Taller Gráfico II — lámina 3' },
-      { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-4.jpg', caption: 'Investigación Examen Taller Gráfico II — lámina 4' },
+    tags: ['Examen', 'Taller Gráfico II', 'La Torre', 'Tarot', 'Caos y regeneración', 'Bioplásticos', 'Pieza editorial'],
+    description: 'Pieza editorial desplegable con troqueles en bioplásticos, desarrollada a partir de la carta del tarot La Torre (Arcano XVI) y el concepto “Caos como principio de regeneración”. El proyecto aborda la regeneración de ecosistemas volcánicos desde una escala microscópica: la colonización microbiana de la lava solidificada y la aparición de nuevas comunidades biológicas, mucho antes de que la regeneración sea visible en el paisaje. La propuesta materializa la ruptura de un orden previo y la proliferación de nueva vida mediante cortes, rasgados y capas de bioplástico elaborado con residuos de naranja, café y mango.\n\nAutora: Antonia Cajigal\n\nDocentes:\nAndrea Torres, Ignacia Santillán\nTaller Gráfico II · Sección 1\nFacultad de Diseño, Universidad del Desarrollo.',
+    cover: 'assets/proyectos/examen-tg2/img/examen-taller2-01.webp',
+    infoAdicional: {
+      autora: 'Antonia Cajigal',
+      docentes: 'Andrea Torres, Ignacia Santillán',
+      anoAcademico: '2026',
+      institucion: 'Universidad del Desarrollo · Facultad de Diseño'
+    },
+    gallerySections: [
+      {
+        title: 'Investigación',
+        scope: 'investigacion',
+        images: [
+          { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-1.png', caption: 'Investigación Examen Taller Gráfico II — lámina 1' },
+          { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-2.png', caption: 'Investigación Examen Taller Gráfico II — lámina 2' },
+          { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-3.jpg', caption: 'Investigación Examen Taller Gráfico II — lámina 3' },
+          { src: 'assets/proyectos/examen-tg2/img/tg2-examen-investigacion-4.jpg', caption: 'Investigación Examen Taller Gráfico II — lámina 4' },
+        ],
+      },
+      {
+        title: 'Fotos finales',
+        scope: 'fotos-finales',
+        images: [
+          { src: 'assets/proyectos/examen-tg2/img/examen-taller2-01.webp', caption: 'Pieza editorial abierta: libro de formato abanico con troqueles en papel y bioplástico, y contenedor desplegado con referencias bibliográficas.' },
+          { src: 'assets/proyectos/examen-tg2/img/examen-taller2-02.webp', caption: 'Libro abanico desplegado sobre el contenedor rojo, con sus troqueles, láminas translúcidas y bioplásticos.' },
+          { src: 'assets/proyectos/examen-tg2/img/examen-taller2-03.webp', caption: 'Pliego con troquel en bioplástico y texto “Pero algo comienza a suceder”, junto a lámina translúcida verde con texto en espiral.' },
+          { src: 'assets/proyectos/examen-tg2/img/examen-taller2-04.webp', caption: 'Contenedor rojo “Entropía” abriéndose a través del troquel rasgable negro.' },
+          { src: 'assets/proyectos/examen-tg2/img/examen-taller2-05.webp', caption: 'Contenedor negro con troquel rasgable de perforaciones circulares, antes de ser abierto.' },
+        ],
+      },
     ],
+    embedVideo: {
+      youtubeId: 'ReOIJFFT9kw',
+      title: 'Video · Examen Taller Gráfico II',
+    },
     pdfs: [
       {
         src: 'assets/proyectos/examen-tg2/investigacion-examen-tg2.pdf',
         label: 'Investigación Examen Taller Gráfico II',
         description: 'PDF · investigación completa',
       },
+      {
+        src: 'assets/proyectos/examen-tg2/lamina-examen-tg2.pdf',
+        label: 'Lámina Examen Taller Gráfico II',
+        description: 'PDF · lámina de examen · Taller Gráfico II',
+      },
+      {
+        src: 'assets/proyectos/examen-tg2/investigacion-2-examen-tg2.pdf',
+        label: 'Investigación 2 · Examen Taller Gráfico II',
+        description: 'PDF · conceptualización, bajada formal, referentes y propuesta de contenido',
+      },
+    ],
+    text: `
+## Sobre el proyecto
+
+La propuesta plantea el **caos como principio de regeneración** a partir de la ruptura de un orden previo y la posterior proliferación de nueva vida. En los entornos volcánicos, la destrucción de un paisaje abre grietas, cavidades y condiciones extremas donde los microorganismos logran establecerse e iniciar procesos biológicos. De este modo, el quiebre y la dispersión impulsan la reorganización y la continuidad de los sistemas vivos.
+
+### Carta del tarot asignada: La Torre (Arcano XVI)
+
+Representa la destrucción repentina de estructuras rígidas, la ruptura de un orden establecido y el colapso de aquello que parecía estable. Aunque suele asociarse con crisis abruptas, también simboliza la liberación necesaria para comenzar desde cero y dar paso a una nueva configuración. En el mapa conceptual, la carta se vincula con el rayo y la corona (verdad repentina, ego y poder), con la liberación de los constructos sociales, familiares e individuales, y con la pérdida de estabilidad que decanta en desorden, colapso y derrumbe. Esta lectura se conecta con la erupción volcánica: ruptura, acumulación, regeneración, reorganización y reconstrucción después del colapso.
+
+### Conceptos clave
+
+- **Entropía:** medida del desorden de un sistema.
+- **Erupción:** emisión de materias sólidas, líquidas o gaseosas por aberturas o grietas de la corteza terrestre, que puede ser repentina y violenta.
+- **Regeneración:** reconstrucción que hace un organismo vivo por sí mismo de sus partes perdidas o dañadas.
+
+### Propuesta de contenido
+
+El contenido aborda la regeneración de ecosistemas volcánicos desde una **escala microscópica**, enfocándose en procesos biológicos invisibles a simple vista. A través de la colonización microbiana de la lava solidificada y la aparición de nuevas comunidades biológicas, muestra cómo la vida comienza a reorganizar un entorno devastado, mucho antes de que la regeneración sea visible en el paisaje. Como referencia visual se trabajaron cultivos en agar de *Sphingomonas phyllosphaerae* y *Bacillus licheniformis*, microorganismos asociados a la colonización pionera de la lava recién enfriada.
+
+### Antecedentes y referentes
+
+- **Contraste cromático** para generar impacto.
+- **Encuadernaciones desplegables tipo abanico** para extender el contenido en una secuencia continua (Elbel).
+- **Estructuras pop-up** para generar composiciones tridimensionales a partir del despliegue del papel (Kelli Anderson, Maria Chernakova).
+- **Modos de apertura** de piezas editoriales con troquel, plegado y desplegado (Rang Li).
+- **Rasgado como recurso gráfico** y mecanismo para descubrir el contenido (Kakao Pay).
+
+### Conceptualización
+
+El caos, entendido como una ruptura del orden existente, puede constituir el punto de partida para la aparición de nuevas formas de vida y organización. En los entornos volcánicos, la transformación radical del paisaje genera condiciones extremas en las que ciertos microorganismos pueden establecerse y participar en la formación de nuevos sistemas biológicos. El recorrido conceptual va de la destrucción y el caos (erupción volcánica, desplazamiento, reorganización de componentes) a la regeneración (colonización microbiana, nuevo orden, crecimiento, reparación): incluso en medio de la destrucción, la vida encuentra nuevas formas de comenzar.
+
+### Bajada formal
+
+- **Caos** (fragmentación, dispersión, ruptura, irregularidad, desorden): se representa mediante formas irregulares, fragmentadas y asimétricas, líneas quebradas, texturas rugosas y tonos oscuros como el negro, el gris y el rojo volcánico.
+- **Regeneración** (proliferación, ramificación, conexión, expansión, recomposición): se expresa a través de formas orgánicas, ramificaciones, patrones celulares y estructuras conectadas, incorporando tonos minerales, ocres y verdes que sugieren la aparición de nuevas formas de vida.
+
+### Referentes gráficos de la investigación
+
+- **Hesign, *Another reading*:** técnica de corte de papel que genera sensación de desorden.
+- **Koliadimas (2018):** contraste de color rojo sobre imagen en modo de fusión multiplicar o similar, para crear apariencia de algo brusco.
+- **Christie’s, *Phrases* (Survage y Adler, 1950):** aplicación de diferentes materialidades, texturas e irregularidades; el contraste cromático acentúa la profundidad y refuerza su carácter material y escultórico.
+- **PaperPan:** referente de papeles calados con patrón reticular.
+- **Double Dutch Design, *Flower-gathering*:** uso de texturas irregulares y técnicas de creación de sustrato irregular con aspecto líquido o rocoso.
+
+### Fuentes de la propuesta de contenido
+
+1. **Los terrenos volcánicos jóvenes son ventanas a la colonización microbiana** (Hadland et al., 2024): las erupciones generan sustratos inicialmente estériles, como fuentes termales, fumarolas y coladas de lava, colonizados por microorganismos pioneros; un modelo clave para estudiar la Tierra primitiva y guiar la búsqueda de vida en Marte.
+2. **Perturbaciones volcánicas y recuperación de los ecosistemas** (del Moral y Grishin, 1999): cómo responden las comunidades biológicas y se recuperan los ecosistemas tras las erupciones; las etapas iniciales dependen de eventos estocásticos y de legados biológicos o micrositios de refugio.
+3. **Recuperación temprana de la vegetación tras la erupción explosiva del volcán Chaitén** (Moreno-Gonzalez et al., 2024): un año después de la erupción de 2008, la recuperación mostró un gradiente de daño según la distancia y la altitud, con regeneración principalmente por rebrote vegetativo.
+4. **She fell in love with the majesty of volcanoes—and changed how science sees them** (Wei-Haas, 2023): artículo sobre el documental *Fire of Love* y la pareja de vulcanólogos Katia y Maurice Krafft.
+5. **Cómo las erupciones volcánicas ayudan a nutrir el mundo** (Wei-Haas, 2021): colonias microbianas de colores en cuevas de lava hawaianas, fotografiadas por Kenneth Ingham.
+6. **Tres erupciones en el volcán Fagradalsfjall, en Islandia** (Hadland et al., 2025): la vida microbiana llega a la lava en cuestión de horas, en un proceso de colonización ordenado en dos pasos y predecible entre erupciones.
+    `,
+    stage2: {
+      title: 'Fotografías utilizadas en la pieza editorial',
+      description: `
+- **Imagen 1:** Gry, T. (2021). *A lava flow in the middle of a mountain* [Fotografía]. [Unsplash](https://unsplash.com/photos/a-lava-flow-in-the-middle-of-a-mountain-As0MSiLXOsQ).
+- **Imagen 2:** Zotov, D. (2022). *A group of people on a rock* [Fotografía]. [Unsplash](https://unsplash.com/photos/a-group-of-people-on-a-rock-VPRt-yIeJEg).
+- **Imagen 3:** Faulkner, R. (2022). *A large rock formation with a sky background* [Fotografía]. [Unsplash](https://unsplash.com/photos/a-large-rock-formation-with-a-sky-background-A9jFsAI-0kg).
+- **Imagen 4:** Renter, R. (2021). *Brown and black abstract painting* [Fotografía]. [Unsplash](https://unsplash.com/photos/brown-and-black-abstract-painting-lY86nIeUbQA).
+- **Imagen 5:** Alan. (2013). *Sphingomonas phyllosphaerae* [Fotografía]. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sphingomonas_phyllosphaerae_Alan.jpg).
+- **Imagen 6:** Department of Medical Microbiology and Infectious Diseases, Erasmus MC. (s. f.). *Bacillus licheniformis: Blood agar 48h culture incubated with O2* [Fotografía]. [Microbe Canvas](https://microbecanvas.com/Bacteria/gram-positive-rods/cells-with-spores/facultative-anaerobic-1/lecithinase-negative/bacillus-licheniformis.html).
+      `,
+    },
+    timeline: [
+      { title: 'Conceptualización y estructura editorial', desc: 'Exploración inicial de la estructura editorial y la secuencia narrativa a partir del concepto de caos y regeneración.' },
+      { title: 'Maquetas blancas', desc: 'Iteraciones de maqueta blanca para revisar mecanismos y, luego, con contenido e imágenes.' },
+      { title: 'Modelado y matrices', desc: 'Modelado digital de moldes en Blender y producción física de las matrices mediante impresión 3D.' },
+      { title: 'Pruebas de bioplásticos', desc: 'Bioplásticos con hidrocoloide de gelatina, usando residuos de mango y de naranja como carga orgánica. Testeo de láminas y de cantidad de carga para equilibrar capacidad de corte y aspecto.' },
+      { title: 'Diseño de troqueles', desc: 'Diseño de troqueles, prueba de corte y armado en cartulina, y prueba de impresión láser sobre cartulina verde claro.' },
+      { title: 'Troqueles en bioplásticos', desc: 'Prueba de corte de troqueles en bioplásticos de naranja, café y mango.' },
+      { title: 'Troquel rasgable del contenedor', desc: 'Prueba de corte del troquel rasgable y planimetría del troquel del contenedor.' },
+      { title: 'Fotografías finales y lámina', desc: 'Registro fotográfico de la pieza final y síntesis del proceso en la lámina de examen.' },
+    ],
+    downloads: [
+      { name: 'Investigación Examen Taller Gráfico II', desc: 'PDF · investigación completa', url: 'assets/proyectos/examen-tg2/investigacion-examen-tg2.pdf', ext: 'PDF', size: '' },
+      { name: 'Lámina Examen Taller Gráfico II', desc: 'PDF · lámina de examen', url: 'assets/proyectos/examen-tg2/lamina-examen-tg2.pdf', ext: 'PDF', size: '' },
+      { name: 'Investigación 2 · Examen Taller Gráfico II', desc: 'PDF · conceptualización, referentes y contenido', url: 'assets/proyectos/examen-tg2/investigacion-2-examen-tg2.pdf', ext: 'PDF', size: '' },
     ],
     references: [
+      { text: 'Alan. (2013). Sphingomonas phyllosphaerae [Fotografía]. Wikimedia Commons.', url: 'https://commons.wikimedia.org/wiki/File:Sphingomonas_phyllosphaerae_Alan.jpg' },
+      { text: 'Anderson, K. (2025). Alphabet in motion [Libro pop-up].', url: 'https://www.kellianderson.com/books/alphabetinmotion.html' },
+      { text: 'Archtober. (2026). Make your own pop-up book with Kelli Anderson [Taller]. Poster House.', url: 'https://www.archtober.org/2026-events/make-your-own-pop-up-book-with-kelli-anderson-214934' },
+      { text: 'Christie’s. (s. f.). Phrases [Libro de Léopold Survage y Rose Adler, publicado por PAB en 1950].', url: 'https://www.christies.com/en/lot/lot-6251233' },
       { text: 'Daley, J. (2025, 28 de marzo). Tower tarot card meanings with infographic. PlayingCardDecks.com.', url: 'https://playingcarddecks.com/blogs/news/tower-tarot-card-meanings-with-infographic' },
+      { text: 'D.designh. (s. f.). [Referentes de diseño editorial] [Publicación de Instagram]. Instagram.', url: 'https://www.instagram.com/p/DeW_k75AMK9/?img_index=9&xtok=a3c2eWZmbjZjbnJ4' },
+      { text: 'D.designh. (s. f.). [Modo de apertura de una pieza editorial] [Publicación de Instagram]. Instagram.', url: 'https://www.instagram.com/p/DNvIUw22Apu/?hl=en&img_index=4' },
+      { text: 'del Moral, R., & Grishin, S. Y. (1999). Volcanic disturbances and ecosystem recovery. En L. R. Walker (Ed.), Ecosystems of disturbed ground (pp. 137–160). Elsevier.', url: 'https://faculty.washington.edu/moral/publications/RDM_Grishin.pdf' },
+      { text: 'Department of Medical Microbiology and Infectious Diseases, Erasmus MC. (s. f.). Bacillus licheniformis: Blood agar 48h culture incubated with O2 [Fotografía]. Microbe Canvas.', url: 'https://microbecanvas.com/Bacteria/gram-positive-rods/cells-with-spores/facultative-anaerobic-1/lecithinase-negative/bacillus-licheniformis.html' },
+      { text: 'Double Dutch Design. (s. f.). Flower-gathering.', url: 'https://doubledutch-design.com/artwork/4901574.html' },
+      { text: 'Elbel, B. (s. f.). Bookbinding tutorials. Ben Elbel.', url: 'https://benelbel.com/collections/bookbinding-tutorials' },
+      { text: 'Faulkner, R. (2022). A large rock formation with a sky background [Fotografía]. Unsplash.', url: 'https://unsplash.com/photos/a-large-rock-formation-with-a-sky-background-A9jFsAI-0kg' },
+      { text: 'gritney. (2026). [Fotografía de texturas orgánicas y patrones celulares]. Instagram.' },
+      { text: 'Gry, T. (2021). A lava flow in the middle of a mountain [Fotografía]. Unsplash.', url: 'https://unsplash.com/photos/a-lava-flow-in-the-middle-of-a-mountain-As0MSiLXOsQ' },
+      { text: 'Hadland, N., Hamilton, C. W., Björnsdóttir, S., & Duhamel, S. (2025). Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment. Communications Biology, 8, Artículo 1657.', url: 'https://doi.org/10.1038/s42003-025-09044-1' },
+      { text: 'Hadland, N., Hamilton, C. W., & Duhamel, S. (2024). Young volcanic terrains are windows into early microbial colonization. Communications Earth & Environment, 5, Artículo 114.', url: 'https://doi.org/10.1038/s43247-024-01280-3' },
+      { text: 'Hesign. (s. f.). Another reading.', url: 'https://www.hesign.com/works/another-reading' },
+      { text: 'Kakao Pay Corp. (2021). Kakao Pay New Normal Kit [Proyecto de diseño]. Behance.', url: 'https://www.behance.net/gallery/131603375/Kakao-Pay-New-Normal-Kit' },
+      { text: 'Koliadimas, D. [@dimitris_koliadimas]. (2018). [Publicación de Instagram]. Instagram.', url: 'https://www.instagram.com/p/BoR6l8whkB6/' },
       { text: 'Lequart. (1890). T16 Tarot.png [Carta de tarot, La Torre, Tarot de Marsella]. Wikimedia Commons.', url: 'https://commons.wikimedia.org/wiki/File:T16_Tarot.png' },
       { text: 'Manasses, C. (siglo XIV). Construction and destruction of the Tower of Babel [Miniatura de la Crónica de Manasés]. Wikimedia Commons.', url: 'https://commons.wikimedia.org/wiki/File:08-manasses-chronicle.jpg' },
+      { text: 'Moreno-Gonzalez, R., Díaz, I. A., Christie, D. A., & Lara, A. (2024). Early vegetation recovery after the 2008–2009 explosive eruption of the Chaitén volcano, Chile. Diversity, 17(1), Artículo 14.', url: 'https://doi.org/10.3390/d17010014' },
+      { text: 'PaperPan. (s. f.). PaperPan.', url: 'https://www.paperpan.it/' },
       { text: 'Pérez León, C. (2024). La Torre: significado, número y signo que representa. Lecturas.', url: 'https://www.lecturas.com/horoscopo/astrologia/torre-tarot-significado-numero-y-signo-que-representa_141348' },
       { text: 'Prado, T. (2015, 10 de marzo). La Torre y su implicancia en el tarot. Tarot de Tiziana.', url: 'https://tarotdetiziana.com/la-torre-y-su-implicancia-en-el-tarot/' },
+      { text: 'Rang Li. (2023). Chinese nursery rhymes [Diseño de publicación]. ADC Awards, The One Club for Creativity.', url: 'https://www.oneclub.org/awards/adcawards/-award/49473/chinese-nursery-rhymes/' },
+      { text: 'Real Academia Española. (s. f.). Caos. En Diccionario de la lengua española.', url: 'https://dle.rae.es/caos' },
+      { text: 'Real Academia Española. (s. f.). Entropía. En Diccionario de la lengua española.', url: 'https://dle.rae.es/entrop%C3%ADa' },
+      { text: 'Real Academia Española. (s. f.). Erupción. En Diccionario de la lengua española.', url: 'https://dle.rae.es/erupci%C3%B3n' },
+      { text: 'Real Academia Española. (s. f.). Regeneración. En Diccionario de la lengua española.', url: 'https://dle.rae.es/regeneraci%C3%B3n' },
+      { text: 'Renter, R. (2021). Brown and black abstract painting [Fotografía]. Unsplash.', url: 'https://unsplash.com/photos/brown-and-black-abstract-painting-lY86nIeUbQA' },
       { text: 'Smith, P. C. (1910). RWS Tarot 16 Tower [Carta de tarot, La Torre, Rider-Waite-Smith]. Wikimedia Commons.', url: 'https://commons.wikimedia.org/wiki/File:RWS_Tarot_16_Tower.jpg' },
+      { text: 'smile_adventure_iceland. (2024). [Fotografía de flujos de lava incandescente y fisuras térmicas]. Instagram.' },
+      { text: 'Staugaitis, L. (2018, 30 de julio). A pop-up homage to Caspar Henderson’s Book of Barely Imagined Beings by Maria Chernakova. Colossal.', url: 'https://www.thisiscolossal.com/2018/07/pop-up-book-by-maria-chernakova/' },
       { text: 'The Tower of Babel [Pintura de Pieter Bruegel el Viejo]. (1563). Wikimedia Commons.', url: 'https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg' },
       { text: 'The Tower (Major Arcana), Swiss 1JJ Tarot [Carta de tarot]. (ca. 1831–1838). Wikimedia Commons.', url: 'https://commons.wikimedia.org/wiki/File:1JJ_Tarot_-_Trump_16_-_French_-_La_Maison_de_Dieu.jpg' },
+      { text: 'Wei-Haas, M. (2021, 30 de noviembre). How volcanic eruptions help nourish the world. National Geographic.', url: 'https://www.nationalgeographic.com/magazine/article/how-volcanic-eruptions-help-nourish-the-world' },
+      { text: 'Wei-Haas, M. (2023, 9 de enero). She fell in love with the majesty of volcanoes—and changed how science sees them. National Geographic.', url: 'https://www.nationalgeographic.com/premium/article/fire-of-love-documentary-volcano-volcanologist-katia-krafft' },
+      { text: 'Zotov, D. (2022). A group of people on a rock [Fotografía]. Unsplash.', url: 'https://unsplash.com/photos/a-group-of-people-on-a-rock-VPRt-yIeJEg' },
     ],
   },
   {
@@ -810,7 +958,11 @@ function renderProject(p) {
     html += `
     <div class="section">
       <div class="section-label">Información Institucional</div>
-      <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-family: var(--font); font-size: 14px;">
+      <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-family: var(--font); font-size: 14px;">${p.infoAdicional.autora ? `
+        <tr style="border-bottom: 1px solid rgba(0,0,0,0.08);">
+          <td style="padding: 10px 0; font-weight: 600; color: #111; width: 30%;">Autora:</td>
+          <td style="padding: 10px 0; color: #444;">${esc(p.infoAdicional.autora)}</td>
+        </tr>` : ''}
         <tr style="border-bottom: 1px solid rgba(0,0,0,0.08);">
           <td style="padding: 10px 0; font-weight: 600; color: #111; width: 30%;">Año Académico:</td>
           <td style="padding: 10px 0; color: #444;">${esc(p.infoAdicional.anoAcademico || '')}</td>
@@ -889,6 +1041,11 @@ function renderProject(p) {
 
   if (!isFloraProject && p.mainVideo?.src) {
     html += `<div class="section"><div class="section-label">Video principal</div><article class="video-main"><div class="video-frame"><video controls playsinline preload="metadata" data-video-thumb data-video-src="${esc(p.mainVideo.src)}"><source src="${esc(p.mainVideo.src)}" type="${esc(p.mainVideo.type || 'video/mp4')}"></video></div><div class="media-caption"><span>${esc(p.mainVideo.title || 'Video principal')}</span></div></article></div>`;
+  }
+
+  if (!isFloraProject && p.embedVideo?.youtubeId) {
+    const embedTitle = p.embedVideo.title || 'Video';
+    html += `<div class="section"><div class="section-label">Video</div><article class="video-main"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(p.embedVideo.youtubeId)}" title="${esc(embedTitle)}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;background:#0f0f10;"></iframe></div><div class="media-caption"><span>${esc(embedTitle)}</span></div></article></div>`;
   }
 
   if (!isFloraProject && videoGallery.length) {
